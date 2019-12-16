@@ -11,3 +11,11 @@ L'accent sera mit sur la découverte d'un monde riche et beau mais surtout compl
 Certains choix qu'il prendra auront une influence sur son environnement et son rapport aux autres.
 
 Souvent ce ne sera qu'une influence locale, sur les habitants d'un certain village. Mais parfois certains choix pourront avoir une influence sur le monde entier.
+
+## Chapitre 1 : L'île où tout commence
+
+Le héro est sur une petite île.
+
+Ce chapitre sers essentiellement à familiariser le joueur avec les mécaniques du jeu et a le renseigner sur l'histoire du héro.
+
+Peu de choses à faire, un pécheur lui propose de l'emmener sur le continent pour une certaine somme d'argent. Il lui faudra ramasser du bois et le vendre à un bucheron pour rassembler cette somme.
