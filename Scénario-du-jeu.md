@@ -19,3 +19,12 @@ Le héro est sur une petite île.
 Ce chapitre sers essentiellement à familiariser le joueur avec les mécaniques du jeu et a le renseigner sur l'histoire du héro.
 
 Peu de choses à faire, un pécheur lui propose de l'emmener sur le continent pour une certaine somme d'argent. Il lui faudra ramasser du bois et le vendre à un bucheron pour rassembler cette somme.
+
+
+## Découverte du continent 
+
+### La forêt des arbres magiques 
+
+Il y a une forêt d'arbres magiques. et pour entrer c'est obligé c'est bloqué par un arbre magique gardien. Soit tu négocie avec lui pour passer. Soit tu le tue. Les deux sont compliqués. Négocier c'est quasi impossible si tu as pas été sympa avec l'arbre magique de l'île d'où tu viens. Le tuer c'est quasi impossible sans la hache.
+
+Après quand tu rentre y'a plein d'arbre magique soit tes rentré cleanement et tu discute tout ça tout ça jusqu a trouver l'objet de ta quête. Soit tes rentré en mode violence et la de toute façon personne te parle. On t' attaque et tu peux que attaquer en retour et secouer les arbres jusqu a trouver l'objet de ta quête.
