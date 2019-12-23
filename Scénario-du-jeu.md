@@ -32,3 +32,7 @@ Il y a une forêt dite interdite, y'a un panneau qui l'indique, et le chemin qui
 Il y a une forêt d'arbres magiques. et pour entrer c'est obligé c'est bloqué par un arbre magique gardien. Soit tu négocie avec lui pour passer. Soit tu le tue. Les deux sont compliqués. Négocier c'est quasi impossible si tu as pas été sympa avec l'arbre magique de l'île d'où tu viens. Le tuer c'est quasi impossible sans la hache.
 
 Après quand tu rentre y'a plein d'arbre magique soit tes rentré cleanement et tu discute tout ça tout ça jusqu a trouver l'objet de ta quête. Soit tes rentré en mode violence et la de toute façon personne te parle. On t' attaque et tu peux que attaquer en retour et secouer les arbres jusqu a trouver l'objet de ta quête.
+
+### L'île du bien être
+
+C'est une île reliée au continent par un pont. Louer une chambre pour une nuit couterais assez cher mais permettrait de bien se reposer et récupérer un coeur.
