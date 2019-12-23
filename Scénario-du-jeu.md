@@ -23,6 +23,10 @@ Peu de choses à faire, un pécheur lui propose de l'emmener sur le continent po
 
 ## Découverte du continent 
 
+### La forêt INTERDITE
+
+Il y a une forêt dite interdite, y'a un panneau qui l'indique, et le chemin qui y mène est parsemé de gardien qui te disent que c'est interdit, mais qui ne te bloquent pas forcement le passage. Cette foret pourrait être "interdite" car il y aurait du trafic de drogue. Tu pourrais soudoyer assez facilement avec de l'argent les gardiens.
+
 ### La forêt des arbres magiques 
 
 Il y a une forêt d'arbres magiques. et pour entrer c'est obligé c'est bloqué par un arbre magique gardien. Soit tu négocie avec lui pour passer. Soit tu le tue. Les deux sont compliqués. Négocier c'est quasi impossible si tu as pas été sympa avec l'arbre magique de l'île d'où tu viens. Le tuer c'est quasi impossible sans la hache.
