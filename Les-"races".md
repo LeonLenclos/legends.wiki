@@ -2,6 +2,10 @@
 
 ## les humains
 
+## les petits diables (nom ?)
+
+## les genre de trolls (nom ?)
+
 ##  les robots
 On trouve deux types de robots: les robots esclaves, qui travaillent surtout dans les villes, et les robots ex-esclaves qui vivent loins des humains dans les forets par exemple.
 ##  les arbres magiques/qui parlent 
