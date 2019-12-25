@@ -21,7 +21,11 @@ Ce chapitre sers essentiellement à familiariser le joueur avec les mécaniques 
 Peu de choses à faire, un pécheur lui propose de l'emmener sur le continent pour une certaine somme d'argent. Il lui faudra ramasser du bois et le vendre à un bucheron pour rassembler cette somme.
 
 
-## Découverte du continent 
+## Chapitre 2 : Découverte du continent 
+
+### La ferme
+
+Juste un moyen de gagner des sous.
 
 ### La forêt INTERDITE
 
