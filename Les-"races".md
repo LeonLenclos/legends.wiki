@@ -2,15 +2,39 @@
 
 ## les humains
 
-## les petits diables (nom ?)
+Déjà c'est la race du héro. En plus c'est la race du joueur. On part sur des humains qui ressemblent un peu à des humains normaux. Toutes les connaissances et les technologies et les habitudes des humains de la terre du 21e siècle sont permises.
 
-## les genre de trolls (nom ?)
+### Magie
+
+Les humains sont capable de magie. Mais un certain type de magie spécial pas forcement la même magie que les autres races. En fait c'est vachement basé sur le principe de formule magique.
+
+On apprend une formule magique dans une école de magie ou dans un livre de magie. Ou alors c'est un magicien qui nous la dit. Après il suffit de pronnoncer la formule pour que le sors s'actionne !
+
+Les formules sont un peu secrettes, les magiciens sont en général un peu radins avec leurs formules.
+
+## les diablos (?)
+
+Les diablos sont des petits êtres rouges cornus. Au niveau de la culture et des meurs, ils ressemblent pas mal aux humains et ils parlent la même langue.
+
+Les diablos vivent dans un endroit que les humains appellent l'enfer. En vrai c'est assez cool là bas, tout le monde est gentil et il fait chaud.
+
+Il y a aussi des expatriés, surtout en banlieue des villes. Ils sont assez mal vus par les humains (cercle vicieux : mal vus -> exclus -> précarisés -> contraints à vendre de la drogue / à voler -> mal vus).
+
+## les trolls (nom ?)
+
+Vraiment considérés comme des monstres par les humains. Les trolls sont des grands bipèdes verts de peau.
+
+Ils ne parlent pas la langue des humains et les humains ne parlent pas leur langue. Apprendre la langue des trolls est un peu mal vu. Pas vraiment interdit par la lois mais un flic peut te faire chier si tu as un livre de langue de troll sur toi.
+
+En général les trolls et les humains se tapent dessus.
+
+Les trolls sont plutôt solitaires.
 
 ##  les robots
+
 On trouve deux types de robots: les robots esclaves, qui travaillent surtout dans les villes, et les robots ex-esclaves qui vivent loins des humains dans les forets par exemple.
+
 ##  les arbres magiques/qui parlent 
-_(il pourrait y avoir une scene un peu drole où tu te retrouve dans une foret d'arbres magiques et quand tu parles avec eux yen a qui te disent genre "va voir Boisbois l'Arbre, il te renseignera mieux que moi", sauf que t'es dans une foret et il y a enormement darbres)_
-## 
 
 
 
