@@ -37,6 +37,8 @@ Il y a une forêt d'arbres magiques. et pour entrer c'est obligé c'est bloqué 
 
 Après quand tu rentre y'a plein d'arbre magique soit tes rentré cleanement et tu discute tout ça tout ça jusqu a trouver l'objet de ta quête. Soit tes rentré en mode violence et la de toute façon personne te parle. On t' attaque et tu peux que attaquer en retour et secouer les arbres jusqu a trouver l'objet de ta quête.
 
+_(il pourrait y avoir une scene un peu drole où tu te retrouve dans une foret d'arbres magiques et quand tu parles avec eux yen a qui te disent genre "va voir Boisbois l'Arbre, il te renseignera mieux que moi", sauf que t'es dans une foret et il y a enormement darbres)_
+
 ### L'île du bien être
 
 C'est une île reliée au continent par un pont. Louer une chambre pour une nuit couterais assez cher mais permettrait de bien se reposer et récupérer un coeur.
