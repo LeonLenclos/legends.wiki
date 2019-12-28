@@ -38,6 +38,9 @@ Juste un moyen de gagner des sous.
 
 C'est une île reliée au continent par un pont. Louer une chambre pour une nuit couterais assez cher mais permettrait de bien se reposer et récupérer ta vie.
 
+# La ville
+
+
 ## Chapitre 3 : La forêt INTERDITE
 
 Il y a une forêt dite interdite, y'a un panneau qui l'indique, et le chemin qui y mène est parsemé de gardien qui te disent que c'est interdit, mais qui ne te bloquent pas forcement le passage.
