@@ -12,6 +12,8 @@ On apprend une formule magique dans une école de magie ou dans un livre de magi
 
 Les formules sont un peu secrettes, les magiciens sont en général un peu radins avec leurs formules.
 
+Les écoles de magie sont très chères, il y a donc peu de vrai magiciens. La plupart des humains qui veulent s'y coller utilisent donc des parchemins.
+
 ## les diablos (?)
 
 Les diablos sont des petits êtres rouges cornus. Au niveau de la culture et des meurs, ils ressemblent pas mal aux humains et ils parlent la même langue.
