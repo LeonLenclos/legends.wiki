@@ -6,13 +6,12 @@ Déjà c'est la race du héro. En plus c'est la race du joueur. On part sur des 
 
 ### Magie
 
-Les humains sont capable de magie. Mais un certain type de magie spécial pas forcement la même magie que les autres races. En fait c'est vachement basé sur le principe de formule magique.
+Il y a deux façon pour les humains de faire de la magie: via des parchemins ou via l'apprentissage de sorts.
+Un parchemin est un papier où un magicien a concentré de sa magie dedans. Il suffit de prononcer la formule magique inscrite dessus pour déclencher le sort. Une fois le sort lancé, le parchemin s'autodétruit (par en fumée).
+L'autre manière est d'apprendre à concentrer et maîtriser son énergie pour faire des sorts. Faire un sort demande donc beaucoup d'énergie et vous coûte donc des points de vie. Il faut suivre des cours dans une école ou avec un sorcier pour apprendre la magie. Mais c'est assez couteux.
 
-On apprend une formule magique dans une école de magie ou dans un livre de magie. Ou alors c'est un magicien qui nous la dit. Après il suffit de pronnoncer la formule pour que le sors s'actionne !
+Les sorciers en général passent leur temps à donner des cours et à vendre des parchemins pour se faire de l'argent. Ils vendent leur cours assez cher pour éviter qu'il y ait trop de sorcier qui pourrait ruiner leur business.
 
-Les formules sont un peu secrettes, les magiciens sont en général un peu radins avec leurs formules.
-
-Les écoles de magie sont très chères, il y a donc peu de vrai magiciens. La plupart des humains qui veulent s'y coller utilisent donc des parchemins.
 
 ## les diablos (?)
 
