@@ -1,1 +1,1 @@
-Test
+[Hero](https://github.com/LeonLenclos/legends/wiki/Le-h%C3%A9ro)
