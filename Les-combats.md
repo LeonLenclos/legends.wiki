@@ -21,5 +21,5 @@ proba
 -pistolet: 
 0 / 7 / 10 / 12
 
-- arc
+-arc
 0 / 6 / 8 / 11
