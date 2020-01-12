@@ -1,25 +1,41 @@
-Chaque arme peut : rater "R"/ faire un coup normal "C" / faire un coup critique "CC" / (voire pourquoi pas des giga critique assez rare "GC")
+Chaque arme peut : 
+- rater "R"
+- faire un coup normal "C"
+- faire un coup critique "CC"
+- pourquoi pas des giga critique assez rare "GC"
 
-dans l'ordre, R, C, CC, GC
-proba
--coup de poing: 
-0 / 1 / 3 / 4
+dans l'ordre : GC / CC / C / R
 
+## Proba
 
--hache: 
-0 / 3 / 5 / 7
+Exemple de proba classique :
 
+0,1 / 0,2 / 0,8 / 1
 
--épée: 
-0 / 5 / 7 / 9
+**rappel :** ce n'est pas la véritable répartition des proba, c'est à chaque fois la proba d'avoir cet effet si tout les précédents ont raté. (pour l'exemple ci dessous la veritable repartition des proba serait (si mes calculs sont justes) 0,1 / 0,18 / 0,65 / 0,06)
 
+**rappel :** le dernier coup (R) doit toujours avoir une proba de 1
+## HIT
 
--boule de feu avec parchemin (rater un sort pourrait se retourner contre soit?
--3 / 10 / 13 / 15
+- coup de poing: 
 
+    4 / 3 / 1 / 0
 
--pistolet: 
-0 / 7 / 10 / 12
+- hache: 
+    
+    7 / 5 / 3 / 0
 
--arc
-0 / 6 / 8 / 11
+- épée: 
+
+    9 / 7 / 5 / 0
+
+- boule de feu avec parchemin (rater un sort pourrait se retourner contre soit?
+
+    15 / 13 / 10 / -3
+
+- pistolet: 
+
+    12 / 10 / 7 / 0
+
+- arc
+11 / 8 / 6 / 0
