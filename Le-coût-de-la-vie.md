@@ -6,9 +6,14 @@ Les prix sont indiqués en OR. L'or est la monnaie de LEGENDS, il se peux que da
 Rémunération par minute de jeu pour un travail mal payé : 
 
 ### Les armes:
-- hache:
-- épée:
-- dague:
+- hache: 50
+- épée: 200
+- arc: 50
+- pistolet: 1000
+
+### Munitions:
+- flèche: 4
+- balle pistolet: 7
 
 ### Les sorts:
 _parchemins_
@@ -16,6 +21,11 @@ _parchemins_
 
 ### Autres:
 - cigarettes de contrebande
+
+### Les transports:
+- bateau île départ:
+- train:
+
 
 ### Se reposer (cela permet de reprendre de la vie):
 - auberge de jeunesse:
