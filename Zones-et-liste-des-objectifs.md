@@ -24,10 +24,19 @@
 
 
 # ZONE 4 : desert
-- cactus qui piquent
+- cactus qui font des dégats quand on va dessus
 
 ## SOUS ZONE : fiesta paradise
+- faire la fieeeesstaaaaa
 - se baigner à la plage
+
 # ZONE 5 : l'enfer
+- des diablos
+- de la lave?
+
 # ZONE 6 : la glace
+- un yéti (un boss? qui bloquerait l'acces a une zone)
+
 # ZONE 7 : la nuit
+- une zone où on y voit strictement rien, on avance a l'aveuglette
+- des créatures où on ne voit que leur yeux
