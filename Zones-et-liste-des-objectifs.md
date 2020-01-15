@@ -7,7 +7,7 @@
 - travail à la ferme
 - vente à la sauvette / diablos
 
-## SOUS ZONE 1_0 Le village
+## SOUS ZONE 1_0 Le village
 
 - maison richelieu 
 - boutique armement 
@@ -19,7 +19,7 @@
 - cercle de sorcieres
 - présence de garde forestier
 
-## SOUS ZONE 3_0 village de troll : 
+## SOUS ZONE 3_0 village de troll
 
 
 # ZONE 3 : capitale
