@@ -3,7 +3,7 @@
 - arbre magique
 - bateau
 
-# ZONE 1 : village
+# ZONE 1 : la région
 - travail à la ferme
 - vente à la sauvette / diablos
 
