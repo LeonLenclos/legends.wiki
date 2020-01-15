@@ -1,10 +1,33 @@
 # ZONE 0 : île de départ
+- bucheron
+- arbre magique
+- bateau
+
 # ZONE 1 : village
+- travail à la ferme
+- vente à la sauvette / diablos
+- village: maison richelieu / boutique armement / commissariat /
+
+
 # ZONE 2 : forêt
+- diablos et la fille de richelieu
+- cercle de sorcieres
+- village de troll : 
+- présence de garde forestier
+
 # ZONE 3 : capitale
+- boutiques: armement, vente parchemins
+- école magie
+- gare 
+
 ## SOUS ZONE : la pointe
+
+
 # ZONE 4 : desert
+- cactus qui piquent
+
 ## SOUS ZONE : fiesta paradise
+- se baigner à la plage
 # ZONE 5 : l'enfer
 # ZONE 6 : la glace
 # ZONE 7 : la nuit
