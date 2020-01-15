@@ -1,4 +1,4 @@
-# ZONE 0 : île de départ
+# ZONE 0 : île natale
 - bucheron
 - arbre magique
 - bateau
