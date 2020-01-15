@@ -6,21 +6,28 @@
 # ZONE 1 : village
 - travail à la ferme
 - vente à la sauvette / diablos
-- village: maison richelieu / boutique armement / commissariat /
+
+## SOUS ZONE 1_0 Le village
+
+- maison richelieu 
+- boutique armement 
+- commissariat
 
 
 # ZONE 2 : forêt
 - diablos et la fille de richelieu
 - cercle de sorcieres
-- village de troll : 
 - présence de garde forestier
+
+## SOUS ZONE 3_0 village de troll : 
+
 
 # ZONE 3 : capitale
 - boutiques: armement, vente parchemins
 - école magie
 - gare 
 
-## SOUS ZONE : la pointe
+## SOUS ZONE 3_0 : la pointe
 
 
 # ZONE 4 : desert
