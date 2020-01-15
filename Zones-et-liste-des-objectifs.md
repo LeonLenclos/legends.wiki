@@ -1,49 +1,49 @@
-# ZONE 0 : île natale
+# z0 : île natale
 - bucheron
 - arbre magique
 - bateau
 
-# ZONE 1 : la région
+# z1 : la région
 - travail à la ferme
 - vente à la sauvette / diablos
 
-## SOUS ZONE 1_0 Le village
+## z1-0 : Le village
 
 - maison richelieu 
 - boutique armement 
 - commissariat
 
 
-# ZONE 2 : forêt
+# z2 : forêt
 - diablos et la fille de richelieu
 - cercle de sorcieres
 - présence de garde forestier
 
-## SOUS ZONE 3_0 village de troll
+## z2-0 village de troll
 
 
-# ZONE 3 : capitale
+# z3 : capitale
 - boutiques: armement, vente parchemins
 - école magie
 - gare 
 
-## SOUS ZONE 3_0 : la pointe
+## z3-0 : la pointe
 
 
-# ZONE 4 : desert
+# z4 : desert
 - cactus qui font des dégats quand on va dessus
 
-## SOUS ZONE : fiesta paradise
+## z4-0 : fiesta paradise
 - faire la fieeeesstaaaaa
 - se baigner à la plage
 
-# ZONE 5 : l'enfer
+# z5 : l'enfer
 - des diablos
 - de la lave?
 
-# ZONE 6 : la glace
+# z6 : la glace
 - un yéti (un boss? qui bloquerait l'acces a une zone)
 
-# ZONE 7 : la nuit
+# z7 : la nuit
 - une zone où on y voit strictement rien, on avance a l'aveuglette
 - des créatures où on ne voit que leur yeux
