@@ -19,13 +19,18 @@
 - cercle de sorcieres
 - présence de garde forestier
 
-## z2-0 village de troll
+## z2-0  : village de troll
 
 
 # z3 : capitale
 - boutiques: armement, vente parchemins
 - école magie
-- gare 
+- gare
+- port 
+
+## z2-0 : la campagne (zone au sud de la capitale)
+- canal qui sépare le sud de la glace (pour à la fois rejoindre l'autre côté en bateau, et pour se protéger des monstre de zone de glace)
+- des ponts très sécurisés pour empêcher l'arrivée de monstres
 
 ## z3-0 : la pointe
 
