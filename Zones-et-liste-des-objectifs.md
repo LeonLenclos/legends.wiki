@@ -6,6 +6,7 @@
 # z1 : la région
 - travail à la ferme
 - vente à la sauvette / diablos
+- diablos et la fille de richelieu
 
 ## z1-0 : Le village
 
@@ -15,7 +16,7 @@
 
 
 # z2 : forêt
-- diablos et la fille de richelieu
+
 - cercle de sorcieres
 - présence de garde forestier
 
