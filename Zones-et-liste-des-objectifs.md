@@ -27,7 +27,7 @@
 - boutiques: armement, vente parchemins
 - école magie
 - gare
-- port 
+- port
 
 ## z2-0 : la campagne (zone au sud de la capitale)
 - canal qui sépare le sud de la glace (pour à la fois rejoindre l'autre côté en bateau, et pour se protéger des monstre de zone de glace)
@@ -38,6 +38,7 @@
 
 # z4 : desert
 - cactus qui font des dégats quand on va dessus
+- des gorilles qui lancent des cailloux
 
 ## z4-0 : fiesta paradise
 - faire la fieeeesstaaaaa
