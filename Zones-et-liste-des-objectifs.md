@@ -29,7 +29,7 @@
 - gare
 - port
 
-## z2-0 : la campagne (zone au sud de la capitale)
+## z3-1 : la campagne (zone au sud de la capitale)
 - canal qui sépare le sud de la glace (pour à la fois rejoindre l'autre côté en bateau, et pour se protéger des monstre de zone de glace)
 - des ponts très sécurisés pour empêcher l'arrivée de monstres
 
