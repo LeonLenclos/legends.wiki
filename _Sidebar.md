@@ -1,1 +1,1 @@
-[Hero](https://github.com/LeonLenclos/legends/wiki/Le-h%C3%A9ro)
+**[zones / objectifs](https://github.com/LeonLenclos/legends/wiki/Zones-et-liste-des-objectifs)**
