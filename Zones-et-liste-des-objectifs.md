@@ -4,6 +4,7 @@
 - bateau
 
 # z1 : la région
+- enfant ballon
 - travail à la ferme
 - vente à la sauvette / diablos
 - diablos et la fille de richelieu
